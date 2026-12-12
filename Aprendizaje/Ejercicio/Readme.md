@@ -27,3 +27,13 @@ Identifique cual de las técnicas anteriores produce un agente mejor entrenado p
 ---
 
 * Realice una segunda ronda de entrenamiento utilizando todas las variables que cumplan con el criterio de más del 50 % de información mutua, determine si los modelos mejoran o empeoran y explique por qué.
+
+## Formato de entrega 
+
+Portada / Encabezado
+
+1. Introducción y contexto del problema: Situación de clasificación de COVID-19 Positivo y objetivo de la práctica.
+2. Metodología y selección de variables: Preparación de datos, criterio de información mutua (criterio del 50 %) y configuración de las rondas de entrenamiento.
+3. Resultados experimentales: Comparativa de resultados y gráficos entre rondas, indicando claramente si los modelos mejoran o empeoran.
+4. Análisis teórico y discusión: Justificación teórica del comportamiento observado, por que en ciertos modelos la estimación mejora o empeora y limitaciones de cada técnica.
+5. Conclusiones: Síntesis de hallazgos.

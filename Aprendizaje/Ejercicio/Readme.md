@@ -26,7 +26,7 @@ Identifique cual de las técnicas anteriores produce un agente mejor entrenado p
 
 ---
 
-* Realice una segunda ronda de entrenamiento utilizando todas las variables que cumplan con el criterio de más del 50 % de información mutua, determine si los modelos mejoran o empeoran y explique por qué.
+* Realice una segunda ronda de entrenamiento utilizando las mismas técnicas pero esta vez incluyendo todas las variables que cumplan con el criterio de más del 50 % de información mutua, determine si los modelos mejoran o empeoran y explique por qué.
 
 ## Formato de entrega 
 
